@@ -1,0 +1,118 @@
+Registry-Management.md
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-4,7-18,21-65,68-77,80-93
+  s_71ccf6c7f8da04::t_9ba4537b49d034 5-6,19-20,66-67,78-79,94-96
+  s_71ccf6c7f8da04::t_f83c855508808f 97-98
+Filesystem-Safety.md
+  s_71ccf6c7f8da04::t_9ba4537b49d034 39
+  s_71ccf6c7f8da04::t_682e3bf14d3d38 1-38,40-93
+nupm-Inspect-and-Import.md
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-50,53-94,111
+  s_71ccf6c7f8da04::t_9ba4537b49d034 51-52,95-97
+  s_71ccf6c7f8da04::t_101a8c34d528f9 98-110,112-116
+Nushell-Interop.md
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-4,7-11,14-36,39-45,48-61,64-75,78,83
+  s_71ccf6c7f8da04::t_9ba4537b49d034 5-6,12-13,37-38,46-47,62-63,76-77,79-82,84
+  s_71ccf6c7f8da04::t_856f1d9e9afb36 85-92
+Snapshots-and-Rollback.md
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-19,22-25,28-44,47-75,78-89,92-96,99
+  s_71ccf6c7f8da04::t_9ba4537b49d034 20-21,26-27,45-46,76-77,90-91,97-98,100
+  s_71ccf6c7f8da04::t_682e3bf14d3d38 101-106
+Contributing.md
+  s_71ccf6c7f8da04::t_0b32270dea2784 12-14,29,32,60-61,76-77,126-127,130
+  s_71ccf6c7f8da04::t_9ba4537b49d034 46-48,55-57,83-87,94-97,101-104
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-11,15-22,25,33-45,49-54,58-59,62-75,78-82,88-93,98-100,105-125,128-129
+  s_71ccf6c7f8da04::t_95ff9a7d4e545b 23-24,26-28,30-31
+Architecture.md
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-125
+Doctor.md
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-4,7-20,23-51,54-57,60-67,70-102,105
+  s_71ccf6c7f8da04::t_682e3bf14d3d38 107-111
+  s_71ccf6c7f8da04::t_9ba4537b49d034 5-6,21-22,52-53,58-59,68-69,103-104,106
+Version-Resolution.md
+  s_71ccf6c7f8da04::t_682e3bf14d3d38 1-4,6-9,11-31,33-36,38-69,72-74,76-93
+  s_71ccf6c7f8da04::t_9ba4537b49d034 5,10,32,37,70-71,75
+nupm-Drift-Detection.md
+  s_71ccf6c7f8da04::t_682e3bf14d3d38 1-2,4-7,9-13,15-42,44-50,53-73,76-84,86-97
+  s_71ccf6c7f8da04::t_9ba4537b49d034 3,8,14,43,51-52,74-75,85
+Lockfile-Schema.md
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-4,7-18,21-55,58-61,64-96,99-104
+  s_71ccf6c7f8da04::t_9ba4537b49d034 5-6,19-20,56-57,62-63,97-98,105-107
+Activation-and-Deactivation.md
+  s_71ccf6c7f8da04::t_9ba4537b49d034 3-6,44-45,51-52,80-81,118
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-2,7-43,46-50,53-79,82-117
+  s_71ccf6c7f8da04::t_dd854d6f4c1c8e 119-120
+_Footer.md
+  s_71ccf6c7f8da04::t_222fc2905c9657 1
+Winget.md
+  s_71ccf6c7f8da04::t_682e3bf14d3d38 1-19,22-57,60-63,66-67
+  s_71ccf6c7f8da04::t_9ba4537b49d034 20-21,58-59,64-65
+Inert-Installation.md
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-2,7-8,13-19,22-23,26-30,33-38,41-60,70,80
+  s_71ccf6c7f8da04::t_9ba4537b49d034 3-6,9-12,20-21,24-25,31-32,39-40,61-63
+  s_71ccf6c7f8da04::t_87ec7f6e4c2919 64-69,71-79,81-94
+Nu-Paths-Cache.md
+  s_71ccf6c7f8da04::t_9ba4537b49d034 5,13,23-24,55,58,66,77,87,98,104-105,111-112,115
+  s_71ccf6c7f8da04::t_682e3bf14d3d38 1-4,6-12,14-22,25-54,56-57,59-65,67-76,78-86,88-97,99-103,106-110,113-114,116-129
+Update-Remove-and-GC.md
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-82
+Home.md
+  s_71ccf6c7f8da04::t_177bb4cf808af4 1-68
+nupm-Interoperability.md
+  s_71ccf6c7f8da04::t_9ba4537b49d034 4-5,13-14,52-53,81-82,132-133,135
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-3,6-12,15-51,54-80,83-131,134
+  s_71ccf6c7f8da04::t_1dead334440e20 136-142
+Introduction.md
+  s_71ccf6c7f8da04::t_682e3bf14d3d38 3,102,111-112
+  s_71ccf6c7f8da04::t_c677633b6d3b15 4-8,18-19,25-30,32-34,45-46,73-74,84-85,98-99,108-109
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-2,9-17,20-24,31,35-44,47-62,65-72,75-83,86-97,100-101,103-107,110,113
+  s_71ccf6c7f8da04::t_a914b50c92e266 63-64
+Crash-Recovery-Journals.md
+  s_71ccf6c7f8da04::t_9ba4537b49d034 3,5,9,25,29,38-39,43-44,47,52-53,68,76-77,80,89,92
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-2,4,6-8,10-24,26-28,30-37,40-42,45-46,48-51,54-67,69-75,78-79,81-88,90-91
+Cryptographic-Trust.md
+  s_71ccf6c7f8da04::t_9ba4537b49d034 5-6,12-13,39-40,61-62,67-68,70
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-4,7-11,14-38,41-60,63-66,69
+_Sidebar.md
+  s_71ccf6c7f8da04::t_1d28af810f0ff6 1-43
+Homebrew.md
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-4,7-34,37-69,72-80
+  s_71ccf6c7f8da04::t_9ba4537b49d034 5-6,35-36,70-71,81
+CLI-Reference.md
+  s_71ccf6c7f8da04::t_5f7e759eab7bcf 3-58
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-2
+Quick-Start.md
+  s_71ccf6c7f8da04::t_100e44eb23f078 1-104
+Immutable-Payloads.md
+  s_71ccf6c7f8da04::t_9ba4537b49d034 5-6,13-14,43-44,54-55,100-104
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-4,7-12,15-42,45-53,56-99
+  s_71ccf6c7f8da04::t_41be029c28fdcc 105-106
+Shell-Completions.md
+  s_71ccf6c7f8da04::t_682e3bf14d3d38 1-4,6-9,11-16,18-19,21-31,33-36,38-44,47-60,62-91
+  s_71ccf6c7f8da04::t_9ba4537b49d034 5,10,17,20,32,37,45-46,61
+Testing.md
+  s_71ccf6c7f8da04::t_9ba4537b49d034 5-6,18-19,24-25,54-55,75-76,85-86,91-92,100-102
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-4,7-17,20-23,26-53,56-74,77-84,87-90,93-99
+  s_71ccf6c7f8da04::t_f2324bffa76209 103-104
+Installation.md
+  s_71ccf6c7f8da04::t_02fb13f552d447 3,5-88,93-99,102,104-105,107-121,123-137,140
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-2,4,89-92,100-101,103,106,122,138-139
+Release-Process.md
+  s_71ccf6c7f8da04::t_b25a8ee54c4cd4 1-2,5-15,18-47,50-66,69-71,74-98
+  s_71ccf6c7f8da04::t_9ba4537b49d034 3-4,16-17,48-49,67-68,72-73,99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "4573bf9403ebceb9fcbc9ee889a4bf396bce94fc",
+  "prompts": {},
+  "sessions": {
+    "s_71ccf6c7f8da04": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "66b68357-b93b-488d-9fc6-e7ae00bb99dc",
+        "model": "default"
+      },
+      "human_author": "tonythethompson <tonythethompson@hotmail.com>"
+    }
+  }
+}

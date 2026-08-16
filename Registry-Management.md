@@ -38,7 +38,7 @@ The Registry Manager coordinates between the local Trust Store (for public keys)
 Synchronization is the process of fetching the latest `index.json` and its corresponding `index.json.sig` signature from a remote URL.
 
 ### Signature Verification Flow
-Numan enforces mandatory signature verification for all registry operations. If a network fetch fails or a signature is invalid, Numan attempts to fall back to a "Last Known Good" (LKG) cached index to ensure availability.
+Numan verifies the signature and schema before promoting a fetched index. It preserves the previous verified index and signature as a Last Known Good (LKG) pair, atomically replaces each current cache file only after verification succeeds, and keeps using verified cache data if a network fetch or signature check fails.
 
 ```mermaid
 sequenceDiagram
@@ -52,9 +52,9 @@ sequenceDiagram
     MGR->>HTTP: GET index.json.sig
     MGR->>TRUST: Get Public Key
     TRUST-->>MGR: Key Data
-    MGR->>MGR: Verify Ed25519 Sig
+    MGR->>MGR: Verify signature and schema
     alt Valid Signature
-        MGR->>MGR: Update Cache (LKG)
+        MGR->>MGR: Preserve prior pair as LKG; atomically replace cache files
         MGR-->>CLI: Success
     else Invalid/Fetch Failure
         MGR->>MGR: Load Cached Index
@@ -63,7 +63,7 @@ sequenceDiagram
 ```
 
 ### Official Registry Trust Root
-The official registry has a production trust root built into the binary. This allows `numan init` to auto-configure the official registry without manual key onboarding. The system uses a specific key ID (e.g., `official-2026-07-01`) to identify the built-in trust root.
+The official registry is live at `https://tonythethompson.github.io/numan-registry/index.json`. Numan pins its production trust root, `official-2026-07-01`, in the binary, so `numan init` can configure `official` without manual key onboarding. The protected production workflow publishes the signed index; the public key, deployed signature, and [key-rotation procedure](https://github.com/tonythethompson/numan-registry/blob/main/docs/key-rotation-checklist.md) are available for independent verification.
 
 ## Command Reference
 
@@ -90,7 +90,7 @@ trust_key = "..." # Base64 public key
 
 Registry management adheres to several critical security rules:
 1. **Mandatory Signatures**: All registry indexes must be signed. Bypassing this requires setting `NUMAN_ALLOW_UNSIGNED=1`, which is intended for development only.
-2. **Atomic Writes**: Registry indexes and trust store updates use atomic file operations to prevent corruption during crashes.
+2. **Verified cache promotion**: Only a signature- and schema-validated index is promoted; the prior verified index/signature is retained as LKG and each cache file is atomically replaced.
 3. **Key Isolation**: Public keys are stored in a `TrustStore` and are used to verify specific registries based on their configured name or key ID.
 
 ## Conclusion

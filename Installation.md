@@ -2,7 +2,7 @@
 
 Numan is a cross-platform package manager for [Nushell](https://www.nushell.sh/) built in Rust. Installs are **inert**: `numan install` only writes under `$NUMAN_ROOT` and does not modify the Nushell environment until you run `numan activate`.
 
-Current release: **[v0.1.4](https://github.com/tonythethompson/numan/releases/tag/v0.1.4)**.
+Current release: **[v0.1.4](https://github.com/numan-cli/numan/releases/tag/v0.1.4)**.
 
 ## System requirements
 
@@ -12,7 +12,7 @@ Current release: **[v0.1.4](https://github.com/tonythethompson/numan/releases/ta
 
 ## Pre-built releases
 
-Download the latest archive for your platform from [GitHub Releases](https://github.com/tonythethompson/numan/releases). Each release ships a `SHA256SUMS` file.
+Download the latest archive for your platform from [GitHub Releases](https://github.com/numan-cli/numan/releases). Each release ships a `SHA256SUMS` file.
 
 | Platform | Archive | Binary |
 |----------|---------|--------|
@@ -40,14 +40,14 @@ Expand-Archive numan-<version>-x86_64-pc-windows-msvc.zip -DestinationPath .
 ### Homebrew (macOS / Linux)
 
 ```bash
-brew tap tonythethompson/numan
+brew tap numan-cli/numan
 brew install numan
 ```
 
 Or without a tap:
 
 ```bash
-brew install --formula https://raw.githubusercontent.com/tonythethompson/numan/master/packaging/homebrew/numan.rb
+brew install --formula https://raw.githubusercontent.com/numan-cli/numan/master/packaging/homebrew/numan.rb
 ```
 
 See [Homebrew](Homebrew).
@@ -63,7 +63,7 @@ The installed binary is named `numan`.
 ### From git (latest `master`)
 
 ```bash
-cargo install --git https://github.com/tonythethompson/numan
+cargo install --git https://github.com/numan-cli/numan
 ```
 
 Pin a tag for reproducible installs: `--tag v0.1.4`.
@@ -82,12 +82,12 @@ Until then, install from the in-repo manifest (from a clone of the repository):
 winget install --manifest .\packaging\winget\manifests\t\tonythethompson\Numan\0.1.4
 ```
 
-See [Winget](Winget) and [docs/PACKAGING.md](https://github.com/tonythethompson/numan/blob/master/docs/PACKAGING.md).
+See [Winget](Winget) and [docs/PACKAGING.md](https://github.com/numan-cli/numan/blob/master/docs/PACKAGING.md).
 
 ## Building from source
 
 ```bash
-git clone https://github.com/tonythethompson/numan.git
+git clone https://github.com/numan-cli/numan.git
 cd numan
 cargo install --path .
 ```

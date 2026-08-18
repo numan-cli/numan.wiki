@@ -6,7 +6,7 @@ Copy-paste path from install through first activation. Requires a [Nushell](http
 # Install (pick one)
 cargo install numan-cli
 # or: download a release archive from GitHub Releases and add numan to PATH
-# or: brew tap tonythethompson/numan && brew install numan
+# or: brew tap numan-cli/numan && brew install numan
 
 numan init
 numan registry sync

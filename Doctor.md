@@ -107,5 +107,5 @@ The Doctor & Health Checks module serves as the primary reliability tool for Num
 
 ## See also
 
-- Canonical spec: [docs/numan-doctor.md](https://github.com/tonythethompson/numan/blob/master/docs/numan-doctor.md)
+- Canonical spec: [docs/numan-doctor.md](https://github.com/numan-cli/numan/blob/master/docs/numan-doctor.md)
 

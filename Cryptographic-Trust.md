@@ -46,7 +46,7 @@ The trust store manages public keys for non-official registries. Custom registri
 pub const OFFICIAL_REGISTRY: OfficialRegistry = OfficialRegistry {
     key_id: "official-2026-07-01",
     public_key_b64: "...", 
-    production_url: "https://tonythethompson.github.io/numan-registry/",
+    production_url: "https://numan-cli.github.io/numan-registry/",
 };
 ```
 
@@ -61,7 +61,7 @@ The `update-official-trust-root.sh` script is used to rotate the production trus
 3. **Automated Testing**: Runs `cargo test official_registry` immediately after modification to ensure the new root is functional.
 
 ### Published Signing Evidence
-The official registry is live at `https://tonythethompson.github.io/numan-registry/index.json` and is signed by the provisioned `official-2026-07-01` key. The registry repository publishes the matching public key, detached signature, [production publication runbook](https://github.com/tonythethompson/numan-registry/blob/main/docs/production-cutover-checklist.md), and [successor-key rotation procedure](https://github.com/tonythethompson/numan-registry/blob/main/docs/key-rotation-checklist.md). A new key is first declared inside an index signed by the currently trusted key; clients cache that successor before it becomes the signer.
+The official registry is live at `https://numan-cli.github.io/numan-registry/index.json` and is signed by the provisioned `official-2026-07-01` key. The registry repository publishes the matching public key, detached signature, [production publication runbook](https://github.com/numan-cli/numan-registry/blob/main/docs/production-cutover-checklist.md), and [successor-key rotation procedure](https://github.com/numan-cli/numan-registry/blob/main/docs/key-rotation-checklist.md). A new key is first declared inside an index signed by the currently trusted key; clients cache that successor before it becomes the signer.
 
 ### Security Constraints
 Numan enforces several architecture rules to maintain integrity:

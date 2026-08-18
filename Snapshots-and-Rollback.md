@@ -101,6 +101,6 @@ The Snapshots & Rollback system provides a critical safety net for Nushell envir
 
 ## See also
 
-- Canonical spec: [docs/snapshots-and-rollback.md](https://github.com/tonythethompson/numan/blob/master/docs/snapshots-and-rollback.md)
+- Canonical spec: [docs/snapshots-and-rollback.md](https://github.com/numan-cli/numan/blob/master/docs/snapshots-and-rollback.md)
 - [Update, Remove, and GC](Update-Remove-and-GC)
 

@@ -17,7 +17,7 @@ To begin contributing, developers must have the Rust toolchain and Nushell insta
 The following commands are used to prepare the environment and verify the build:
 
 ```bash
-git clone https://github.com/tonythethompson/numan.git
+git clone https://github.com/numan-cli/numan.git
 cd numan
 cargo build
 cargo test                    # 376 unit + integration tests
@@ -28,7 +28,7 @@ cargo fmt
 cargo test -- --ignored
 ```
 
-Canonical contributor guide: [CONTRIBUTING.md](https://github.com/tonythethompson/numan/blob/master/CONTRIBUTING.md).
+Canonical contributor guide: [CONTRIBUTING.md](https://github.com/numan-cli/numan/blob/master/CONTRIBUTING.md).
 
 ### Project Initialization
 After building, the CLI must be initialized to probe the local Nu installation and create the necessary state directories under the platform-specific root (e.g., `~/.local/share/numan` on Linux).

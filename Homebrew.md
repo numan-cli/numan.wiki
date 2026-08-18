@@ -9,16 +9,16 @@ The Homebrew Formula for Numan provides a standardized distribution mechanism fo
 Users can install Numan via Homebrew through two primary methods: using the official tap or using a direct formula URL.
 
 ### Tap Installation (Recommended)
-The recommended method involves tapping the `tonythethompson/numan` repository. This allows for easier updates and management through standard Homebrew commands.
+The recommended method involves tapping the `numan-cli/numan` repository. This allows for easier updates and management through standard Homebrew commands.
 ```bash
-brew tap tonythethompson/numan
+brew tap numan-cli/numan
 brew install numan
 ```
 
 ### Direct Formula Installation
 For users who do not wish to add a tap, the formula can be installed directly from the raw file in the master branch of the main repository.
 ```bash
-brew install --formula https://raw.githubusercontent.com/tonythethompson/numan/master/packaging/homebrew/numan.rb
+brew install --formula https://raw.githubusercontent.com/numan-cli/numan/master/packaging/homebrew/numan.rb
 ```
 
 ## Formula Architecture and Logic

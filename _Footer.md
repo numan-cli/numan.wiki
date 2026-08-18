@@ -1,1 +1,1 @@
-Numan wiki for [tonythethompson/numan](https://github.com/tonythethompson/numan) · [v0.1.4](https://github.com/tonythethompson/numan/releases/tag/v0.1.4) · MIT
+Numan wiki for [numan-cli/numan](https://github.com/numan-cli/numan) · [v0.1.4](https://github.com/numan-cli/numan/releases/tag/v0.1.4) · MIT

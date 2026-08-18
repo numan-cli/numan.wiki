@@ -58,7 +58,7 @@ The distribution process is multi-faceted, involving direct binary releases and 
 The project is published as `numan-cli`. The release involves running `cargo package --locked` to ensure the environment is reproducible before publishing.
 
 ### 2. Homebrew
-A formula is maintained in a dedicated tap (`tonythethompson/numan`). Updates involve updating the version and SHA256 checksum in the Ruby formula file.
+A formula is maintained in a dedicated tap (`numan-cli/numan`). Updates involve updating the version and SHA256 checksum in the Ruby formula file.
 
 ### 3. Winget (Windows Package Manager)
 Release manifests are maintained following the `winget-pkgs` layout. The `tonythethompson.Numan` identifier is used.

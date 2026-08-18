@@ -63,7 +63,7 @@ sequenceDiagram
 ```
 
 ### Official Registry Trust Root
-The official registry is live at `https://tonythethompson.github.io/numan-registry/index.json`. Numan pins its production trust root, `official-2026-07-01`, in the binary, so `numan init` can configure `official` without manual key onboarding. The protected production workflow publishes the signed index; the public key, deployed signature, and [key-rotation procedure](https://github.com/tonythethompson/numan-registry/blob/main/docs/key-rotation-checklist.md) are available for independent verification.
+The official registry is live at `https://numan-cli.github.io/numan-registry/index.json`. Numan pins its production trust root, `official-2026-07-01`, in the binary, so `numan init` can configure `official` without manual key onboarding. The protected production workflow publishes the signed index; the public key, deployed signature, and [key-rotation procedure](https://github.com/numan-cli/numan-registry/blob/main/docs/key-rotation-checklist.md) are available for independent verification.
 
 ## Command Reference
 
@@ -81,7 +81,7 @@ The `numan registry` subcommand group provides the following management capabili
 Registries are configured within the Numan root `config.toml` file.
 ```toml
 [registries.official]
-url = "https://tonythethompson.github.io/numan-registry/index.json"
+url = "https://numan-cli.github.io/numan-registry/index.json"
 enabled = true
 trust_key = "..." # Base64 public key
 ```

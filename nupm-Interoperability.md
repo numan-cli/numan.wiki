@@ -136,7 +136,7 @@ The nupm interoperability system provides a secure bridge for users to migrate l
 
 ## See also
 
-- Canonical matrix: [docs/nupm-compatibility.md](https://github.com/tonythethompson/numan/blob/master/docs/nupm-compatibility.md)
+- Canonical matrix: [docs/nupm-compatibility.md](https://github.com/numan-cli/numan/blob/master/docs/nupm-compatibility.md)
 - [nupm Inspect and Import](nupm-Inspect-and-Import)
 - [nupm Drift Detection](nupm-Drift-Detection)
 
